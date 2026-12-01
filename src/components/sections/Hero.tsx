@@ -157,7 +157,7 @@ export function Hero() {
                 <div className="mx-auto mt-2.5 h-5 w-24 rounded-full bg-black/70" />
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/hero/portfolio-mobile-v2.webp"
+                  src="/adarshPandey_portfolio/images/hero/portfolio-mobile-v2.webp"
                   alt="Adarsh Pandey portfolio mobile UI"
                   className="h-auto w-full"
                 />
