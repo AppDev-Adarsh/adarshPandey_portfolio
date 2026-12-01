@@ -2,6 +2,9 @@ import type { MetadataRoute } from "next";
 import { siteConfig } from "@/data/portfolio";
 import { cityPath, serviceCities } from "@/data/locations";
 
+export const dynamic = "force-static";
+export const revalidate = false;
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
   const cityEntries = serviceCities.map((city) => ({

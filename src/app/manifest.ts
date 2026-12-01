@@ -2,6 +2,9 @@ import type { MetadataRoute } from "next";
 import { siteConfig } from "@/data/portfolio";
 import { seo } from "@/lib/seo";
 
+export const dynamic = "force-static";
+export const revalidate = false;
+
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: siteConfig.name,
