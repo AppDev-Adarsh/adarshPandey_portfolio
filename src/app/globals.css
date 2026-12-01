@@ -1,26 +1,193 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:is(.dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #f2f4f7;
+  --fg: #0b1220;
+  --muted: #667085;
+  --card: rgba(255, 255, 255, 0.7);
+  --card-solid: #ffffff;
+  --line: rgba(15, 23, 42, 0.08);
+  --accent: #0c9a72;
+  --accent-2: #3a6fe8;
+  --accent-fg: #03140f;
+  --soft: rgba(12, 154, 114, 0.1);
+  --glow: rgba(12, 154, 114, 0.25);
+  --surface: rgba(255, 255, 255, 0.55);
+  --hero: radial-gradient(ellipse 80% 55% at 10% 0%, rgba(12, 154, 114, 0.14), transparent 55%),
+    radial-gradient(ellipse 60% 45% at 95% 10%, rgba(58, 111, 232, 0.1), transparent 50%),
+    linear-gradient(180deg, #e9eef5 0%, #f2f4f7 100%);
+  --elev: 0 1px 0 rgba(255, 255, 255, 0.65) inset, 0 20px 50px -28px rgba(15, 23, 42, 0.22);
+}
+
+.dark {
+  --bg: #03050a;
+  --fg: #edf2f8;
+  --muted: #93a0b4;
+  --card: rgba(255, 255, 255, 0.03);
+  --card-solid: #0a0f16;
+  --line: rgba(255, 255, 255, 0.08);
+  --accent: #3ef0b0;
+  --accent-2: #7aa6ff;
+  --accent-fg: #03140f;
+  --soft: rgba(62, 240, 176, 0.1);
+  --glow: rgba(62, 240, 176, 0.28);
+  --surface: rgba(255, 255, 255, 0.04);
+  --hero: radial-gradient(ellipse 80% 55% at 8% -5%, rgba(62, 240, 176, 0.12), transparent 52%),
+    radial-gradient(ellipse 60% 45% at 95% 5%, rgba(122, 166, 255, 0.1), transparent 48%),
+    radial-gradient(ellipse 50% 35% at 50% 100%, rgba(62, 240, 176, 0.05), transparent 55%),
+    linear-gradient(180deg, #03050a 0%, #060910 100%);
+  --elev: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 28px 60px -30px rgba(0, 0, 0, 0.7);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-muted-foreground: var(--muted);
+  --color-card: var(--card);
+  --color-card-solid: var(--card-solid);
+  --color-border: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-fg);
+  --color-accent-soft: var(--soft);
+  --color-accent-secondary: var(--accent-2);
+  --color-ring: var(--accent);
+  --color-glow: var(--glow);
+  --color-surface: var(--surface);
+  --font-sans: var(--font-outfit);
+  --font-display: var(--font-syne);
+  --font-mono: var(--font-jetbrains);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-outfit), system-ui, sans-serif;
+  overflow-x: hidden;
+  letter-spacing: -0.011em;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--accent) 30%, transparent);
+}
+
+.font-display,
+h1,
+h2,
+h3 {
+  font-family: var(--font-syne), var(--font-outfit), sans-serif;
+  letter-spacing: -0.03em;
+}
+
+.panel {
+  background: linear-gradient(165deg, rgba(255, 255, 255, 0.06), transparent 40%), var(--card);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  box-shadow: var(--elev);
+}
+
+.panel-lift {
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease,
+    border-color 0.3s ease;
+}
+
+.panel-lift:hover {
+  transform: translateY(-5px);
+  border-color: color-mix(in oklab, var(--accent) 30%, var(--line));
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.08) inset, 0 30px 70px -32px var(--glow);
+}
+
+.grad-text {
+  background: linear-gradient(115deg, var(--fg) 10%, var(--accent) 50%, var(--accent-2) 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.grad-fill {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+}
+
+.hairline {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in oklab, var(--accent) 40%, var(--line)),
+    color-mix(in oklab, var(--accent-2) 30%, var(--line)),
+    transparent
+  );
+}
+
+.grid-mask {
+  background-image: linear-gradient(
+      to right,
+      color-mix(in oklab, var(--fg) 3.5%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      color-mix(in oklab, var(--fg) 3.5%, transparent) 1px,
+      transparent 1px
+    );
+  background-size: 70px 70px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 20%, #000, transparent);
+}
+
+.blob {
+  border-radius: 9999px;
+  filter: blur(70px);
+  opacity: 0.5;
+}
+
+.dot-live {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background: var(--accent);
+  animation: pulse-ring 2.2s ease-out infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in oklab, var(--accent) 45%, transparent);
+  }
+  70% {
+    box-shadow: 0 0 0 10px transparent;
+  }
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+
+@keyframes float-y {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.float-y {
+  animation: float-y 6.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .dot-live,
+  .float-y,
+  .panel-lift:hover {
+    animation: none;
+    transform: none;
+  }
 }

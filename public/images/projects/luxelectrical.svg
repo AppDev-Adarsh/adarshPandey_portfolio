@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="LuxElectrical">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e14"/>
+      <stop offset="55%" stop-color="#101826"/>
+      <stop offset="100%" stop-color="#0c121c"/>
+    </linearGradient>
+    <linearGradient id="a" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#0d9f6e"/>
+    </linearGradient>
+    <radialGradient id="r" cx="70%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#g)"/>
+  <rect width="1200" height="750" fill="url(#r)"/>
+  <circle cx="980" cy="140" r="180" fill="#0d9f6e" fill-opacity="0.12"/>
+  <rect x="72" y="72" width="1056" height="606" rx="36" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="72" y="72" width="8" height="606" rx="4" fill="url(#a)"/>
+  <text x="120" y="180" fill="rgba(255,255,255,0.55)" font-family="system-ui,sans-serif" font-size="22" font-weight="600" letter-spacing="4">JOB MANAGEMENT</text>
+  <text x="120" y="270" fill="#e8eef5" font-family="system-ui,sans-serif" font-size="72" font-weight="700">LuxElectrical</text>
+  <text x="120" y="330" fill="rgba(232,238,245,0.55)" font-family="system-ui,sans-serif" font-size="28">React Native · Production Mobile</text>
+  <rect x="120" y="390" width="220" height="10" rx="5" fill="url(#a)"/>
+  <rect x="120" y="520" width="280" height="56" rx="16" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="150" y="555" fill="#e8eef5" font-family="system-ui,sans-serif" font-size="20">iOS &amp; Android</text>
+</svg>
