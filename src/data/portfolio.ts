@@ -9,6 +9,11 @@ import type {
   Testimonial,
 } from "@/types";
 
+
+const BASE_PATH = "/adarshPandey_portfolio";
+
+const publicAsset = (path: string) => `${BASE_PATH}${path}`;
+
 export const siteConfig = {
   name: "Adarsh Pandey",
   title: "React Native & Web Developer | iOS, Android, Next.js",
@@ -218,16 +223,16 @@ export const projects: Project[] = [
       "https://apps.apple.com/us/app/teksol-electrical/id6738270311",
     playStoreUrl:
       "https://play.google.com/store/apps/details?id=com.teksol_app",
-    image: "/images/projects/teksol/shot-1.webp",
+    image: publicAsset("/images/projects/teksol/shot-1.webp"),
     gallery: [
-      "/images/projects/teksol/shot-1.webp",
-      "/images/projects/teksol/shot-2.webp",
-      "/images/projects/teksol/shot-3.webp",
-      "/images/projects/teksol/shot-4.webp",
-      "/images/projects/teksol/shot-5.webp",
-      "/images/projects/teksol/shot-6.webp",
-      "/images/projects/teksol/shot-7.webp",
-      "/images/projects/teksol/shot-8.webp",
+      publicAsset("/images/projects/teksol/shot-1.webp"),
+      publicAsset("/images/projects/teksol/shot-2.webp"),
+      publicAsset("/images/projects/teksol/shot-3.webp"),
+      publicAsset("/images/projects/teksol/shot-4.webp"),
+      publicAsset("/images/projects/teksol/shot-5.webp"),
+      publicAsset("/images/projects/teksol/shot-6.webp"),
+      publicAsset("/images/projects/teksol/shot-7.webp"),
+      publicAsset("/images/projects/teksol/shot-8.webp"),
     ],
     featured: true,
   },
@@ -253,7 +258,7 @@ export const projects: Project[] = [
     category: "Field Services",
     platforms: ["Android (APK)"],
     githubUrl: "https://github.com/adarshpandey1821",
-    image: "/images/projects/luxelectrical.svg",
+    image: publicAsset("/images/projects/luxelectrical.svg"),
     featured: true,
   },
   {
@@ -280,7 +285,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/adarshpandey1821",
     appStoreUrl:
       "https://apps.apple.com/us/app/constitutional/id1558117839",
-    image: "/images/projects/pocketlaw.svg",
+    image: publicAsset("/images/projects/pocketlaw.svg"),
     featured: true,
   },
   {
@@ -306,16 +311,16 @@ export const projects: Project[] = [
     appStoreUrl: "https://apps.apple.com/in/app/tapitag/id6476366908",
     playStoreUrl:
       "https://play.google.com/store/apps/details?id=com.tapitag",
-    image: "/images/projects/tapitag/shot-1.webp",
+    image: publicAsset("/images/projects/tapitag/shot-1.webp"),
     gallery: [
-      "/images/projects/tapitag/shot-1.webp",
-      "/images/projects/tapitag/shot-2.webp",
-      "/images/projects/tapitag/shot-3.webp",
-      "/images/projects/tapitag/shot-4.webp",
-      "/images/projects/tapitag/shot-5.webp",
-      "/images/projects/tapitag/shot-6.webp",
-      "/images/projects/tapitag/shot-7.webp",
-      "/images/projects/tapitag/shot-8.webp",
+     publicAsset( "/images/projects/tapitag/shot-1.webp"),
+     publicAsset( "/images/projects/tapitag/shot-2.webp"),
+     publicAsset( "/images/projects/tapitag/shot-3.webp"),
+     publicAsset( "/images/projects/tapitag/shot-4.webp"),
+     publicAsset( "/images/projects/tapitag/shot-5.webp"),
+     publicAsset( "/images/projects/tapitag/shot-6.webp"),
+     publicAsset( "/images/projects/tapitag/shot-7.webp"),
+     publicAsset( "/images/projects/tapitag/shot-8.webp"),
     ],
   },
   {
@@ -343,16 +348,16 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/adarshpandey1821",
     playStoreUrl:
       "https://play.google.com/store/apps/details?id=com.denzflow_merch",
-    image: "/images/projects/danzflo/shot-6.webp",
+    image: publicAsset("/images/projects/danzflo/shot-6.webp"),
     gallery: [
-      "/images/projects/danzflo/shot-6.webp",
-      "/images/projects/danzflo/shot-7.webp",
-      "/images/projects/danzflo/shot-1.webp",
-      "/images/projects/danzflo/shot-3.webp",
-      "/images/projects/danzflo/shot-5.webp",
-      "/images/projects/danzflo/shot-4.webp",
-      "/images/projects/danzflo/shot-8.webp",
-      "/images/projects/danzflo/shot-2.webp",
+      publicAsset("/images/projects/danzflo/shot-6.webp"),
+      publicAsset("/images/projects/danzflo/shot-7.webp"),
+      publicAsset("/images/projects/danzflo/shot-1.webp"),
+      publicAsset("/images/projects/danzflo/shot-3.webp"),
+      publicAsset("/images/projects/danzflo/shot-5.webp"),
+      publicAsset("/images/projects/danzflo/shot-4.webp"),
+      publicAsset("/images/projects/danzflo/shot-8.webp"),
+      publicAsset("/images/projects/danzflo/shot-2.webp"),
     ],
     featured: true,
   },
@@ -379,7 +384,7 @@ export const projects: Project[] = [
     platforms: ["Web"],
     githubUrl: "https://github.com/adarshpandey1821",
     liveUrl: siteConfig.url,
-    image: "/images/projects/portfolio-web.svg",
+    image: publicAsset("/images/projects/portfolio-web.svg"),
     featured: true,
   },
   {
@@ -402,7 +407,7 @@ export const projects: Project[] = [
     category: "Payments",
     platforms: ["Android"],
     githubUrl: "https://github.com/adarshpandey1821",
-    image: "/images/projects/justtip.svg",
+    image:publicAsset( "/images/projects/justtip.svg"),
   },
   {
     id: "screenshare",
@@ -424,7 +429,7 @@ export const projects: Project[] = [
     category: "Productivity",
     platforms: ["Android"],
     githubUrl: "https://github.com/adarshpandey1821",
-    image: "/images/projects/screenshare.svg",
+    image: publicAsset("/images/projects/screenshare.svg"),
   },
 ];
 
